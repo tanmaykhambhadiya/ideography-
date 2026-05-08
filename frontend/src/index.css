@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-theme: #ffaf00;
+  --color-dark: #000000;
+  --color-light: #f8f9fa;
+  --font-heading: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+}
+
+:root {
+  background-color: #000;
+  color: #fff;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-dark);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffaf00;
+  border-radius: 10px;
+}
